@@ -7,7 +7,7 @@
   "private": true,
   "devDependencies": {
     "gulp": "5.0.0",
-    "del": "5.1.0"
+    "del": "9.0.1"
   },
   "dependencies": {
     "@types/jquery": "^3.3.38"
